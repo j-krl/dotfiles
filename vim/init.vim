@@ -27,7 +27,6 @@ set nofixeol
 set colorcolumn=80,88,120
 set signcolumn=yes
 set completeopt=menuone,popup
-set foldopen-=search
 set mouse=a
 set list
 set exrc
