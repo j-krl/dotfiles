@@ -1,7 +1,6 @@
 vim.pack.add({
 	"https://github.com/airblade/vim-gitgutter",
 	"https://github.com/airblade/vim-rooter",
-	"https://github.com/gcmt/taboo.vim",
 	"https://github.com/ibhagwan/fzf-lua",
 	"https://github.com/jeetsukumaran/vim-indentwise",
 	"https://github.com/justinmk/vim-dirvish",
