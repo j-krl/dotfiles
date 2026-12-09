@@ -120,6 +120,8 @@ gaps.outer.right =      0
     ctrl-alt-down = 'focus down'
     ctrl-alt-up = 'focus up'
     ctrl-alt-right = 'focus right'
+    ctrl-alt-leftSquareBracket = 'focus-monitor --wrap-around left'
+    ctrl-alt-rightSquareBracket = 'focus-monitor --wrap-around right'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#move
     ctrl-cmd-left = 'move left'
