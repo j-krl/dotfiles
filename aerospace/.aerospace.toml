@@ -27,7 +27,7 @@ enable-normalization-opposite-orientation-for-nested-containers = true
 accordion-padding = 30
 
 # Possible values: tiles|accordion
-default-root-container-layout = 'tiles'
+default-root-container-layout = 'accordion'
 
 # Possible values: horizontal|vertical|auto
 # 'auto' means: wide monitor (anything wider than high) gets horizontal orientation,
@@ -85,8 +85,8 @@ gaps.outer.right =      0
 # 'main' binding mode must be always presented
 # Fallback value (if you omit the key): mode.main.binding = {}
 [mode.main.binding]
-    ctrl-alt-cmd-left = 'move-node-to-monitor --focus-follows-window --wrap-around left'
-    ctrl-alt-cmd-right = 'move-node-to-monitor --focus-follows-window --wrap-around right'
+    ctrl-alt-cmd-leftSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around left'
+    ctrl-alt-cmd-rightSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around right'
 
     # All possible keys:
     # - Letters.        a, b, c, ..., z
@@ -116,12 +116,14 @@ gaps.outer.right =      0
     # alt-comma = 'layout accordion horizontal vertical'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#focus
-    ctrl-alt-left = 'focus left'
-    ctrl-alt-down = 'focus down'
-    ctrl-alt-up = 'focus up'
-    ctrl-alt-right = 'focus right'
-    ctrl-alt-leftSquareBracket = 'focus-monitor --wrap-around left'
-    ctrl-alt-rightSquareBracket = 'focus-monitor --wrap-around right'
+    ctrl-alt-left = 'focus --wrap-around left'
+    ctrl-alt-down = 'focus --wrap-around down'
+    ctrl-alt-up = 'focus --wrap-around up'
+    ctrl-alt-right = 'focus --wrap-around right'
+    ctrl-alt-cmd-left = 'focus-monitor --wrap-around left'
+    ctrl-alt-cmd-right = 'focus-monitor --wrap-around right'
+    ctrl-alt-semicolon = 'focus-back-and-forth'
+    ctrl-alt-backslash = 'layout tiles accordion'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#move
     ctrl-cmd-left = 'move left'
