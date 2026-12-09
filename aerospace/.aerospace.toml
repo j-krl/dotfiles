@@ -85,9 +85,6 @@ gaps.outer.right =      0
 # 'main' binding mode must be always presented
 # Fallback value (if you omit the key): mode.main.binding = {}
 [mode.main.binding]
-    ctrl-alt-cmd-leftSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around left'
-    ctrl-alt-cmd-rightSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around right'
-
     # All possible keys:
     # - Letters.        a, b, c, ..., z
     # - Numbers.        0, 1, 2, ..., 9
@@ -104,6 +101,11 @@ gaps.outer.right =      0
     # All possible modifiers: cmd, alt, ctrl, shift
 
     # All possible commands: https://nikitabobko.github.io/AeroSpace/commands
+
+    ctrl-alt-cmd-leftSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around left'
+    ctrl-alt-cmd-rightSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around right'
+    shift-ctrl-cmd-left = "move-workspace-to-monitor --wrap-around left"
+    shift-ctrl-cmd-right = "move-workspace-to-monitor --wrap-around right"
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#exec-and-forget
     # You can uncomment the following lines to open up terminal with alt + enter shortcut
