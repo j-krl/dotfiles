@@ -7,3 +7,4 @@ prstat: pr view --json mergeStateStatus,mergeable
 mypr: search prs author:@me state:open
 mypra: search prs author:@me
 pra: pr list --state all
+repow: repo view --web
