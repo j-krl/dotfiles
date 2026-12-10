@@ -130,7 +130,8 @@ gaps.outer.right =      0
     cmd-f8 = 'workspace 8'
     cmd-f9 = 'workspace 9'
 
-    ctrl-alt-semicolon = 'focus-back-and-forth'
+    ctrl-cmd-semicolon = 'focus-back-and-forth'
+    ctrl-cmd-f = 'fullscreen'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
