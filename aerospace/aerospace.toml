@@ -102,24 +102,6 @@ gaps.outer.right =      0
 
     # All possible commands: https://nikitabobko.github.io/AeroSpace/commands
 
-    ctrl-alt-backslash = 'layout tiles accordion'
-
-    ctrl-alt-left = 'focus --wrap-around left'
-    ctrl-alt-down = 'focus --wrap-around down'
-    ctrl-alt-up = 'focus --wrap-around up'
-    ctrl-alt-right = 'focus --wrap-around right'
-    ctrl-cmd-left = 'move left'
-    ctrl-cmd-down = 'move down'
-    ctrl-cmd-up = 'move up'
-    ctrl-cmd-right = 'move right'
-
-    ctrl-alt-cmd-left = 'focus-monitor --wrap-around left'
-    ctrl-alt-cmd-right = 'focus-monitor --wrap-around right'
-    ctrl-alt-cmd-leftSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around left'
-    ctrl-alt-cmd-rightSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around right'
-    ctrl-alt-cmd-comma = "move-workspace-to-monitor --wrap-around left"
-    ctrl-alt-cmd-period = "move-workspace-to-monitor --wrap-around right"
-
     cmd-f1 = 'workspace 1'
     cmd-f2 = 'workspace 2'
     cmd-f3 = 'workspace 3'
@@ -130,8 +112,49 @@ gaps.outer.right =      0
     cmd-f8 = 'workspace 8'
     cmd-f9 = 'workspace 9'
 
-    ctrl-cmd-semicolon = 'focus-back-and-forth'
+    ctrl-alt-left = 'focus --wrap-around left'
+    ctrl-alt-down = 'focus --wrap-around down'
+    ctrl-alt-up = 'focus --wrap-around up'
+    ctrl-alt-right = 'focus --wrap-around right'
+    ctrl-alt-leftSquareBracket = 'workspace --wrap-around prev'
+    ctrl-alt-rightSquareBracket = 'workspace --wrap-around next'
+    ctrl-alt-minus = 'list-workspaces --all | workspace --stdin --wrap-around prev'
+    ctrl-alt-equal = 'list-workspaces --all | workspace --stdin --wrap-around next'
+    ctrl-alt-semicolon = 'focus-back-and-forth'
+    ctrl-alt-quote = 'workspace-back-and-forth'
+
+    ctrl-cmd-left = 'move left'
+    ctrl-cmd-down = 'move down'
+    ctrl-cmd-up = 'move up'
+    ctrl-cmd-right = 'move right'
+    ctrl-cmd-h = 'join-with left'
+    ctrl-cmd-j = 'join-with down'
+    ctrl-cmd-k = 'join-with up'
+    ctrl-cmd-l = 'join-with right'
+    ctrl-cmd-f1 = 'move-node-to-workspace -- 1'
+    ctrl-cmd-f2 = 'move-node-to-workspace -- 2'
+    ctrl-cmd-f3 = 'move-node-to-workspace -- 3'
+    ctrl-cmd-f4 = 'move-node-to-workspace -- 4'
+    ctrl-cmd-f5 = 'move-node-to-workspace -- 5'
+    ctrl-cmd-f6 = 'move-node-to-workspace -- 6'
+    ctrl-cmd-f7 = 'move-node-to-workspace -- 7'
+    ctrl-cmd-f8 = 'move-node-to-workspace -- 8'
+    ctrl-cmd-f9 = 'move-node-to-workspace -- 9'
+
+    ctrl-alt-cmd-left = 'focus-monitor --wrap-around left'
+    ctrl-alt-cmd-right = 'focus-monitor --wrap-around right'
+    ctrl-alt-cmd-leftSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around left'
+    ctrl-alt-cmd-rightSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around right'
+    ctrl-alt-cmd-comma = "move-workspace-to-monitor --wrap-around left"
+    ctrl-alt-cmd-period = "move-workspace-to-monitor --wrap-around right"
+
+    ctrl-cmd-backslash = 'layout tiles accordion'
     ctrl-cmd-f = 'fullscreen'
+    ctrl-cmd-minus = 'resize smart -100'
+    ctrl-cmd-equal = 'resize smart +100'
+    ctrl-cmd-leftSquareBracket = 'resize smart -500'
+    ctrl-cmd-rightSquareBracket = 'resize smart +500'
+    ctrl-cmd-period = 'balance-sizes'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
