@@ -3,7 +3,7 @@ command! -bang Prbcreate call GhPrBuf("gh pr create" .. (<bang>0 ? " --draft" : 
 command! -bang Prqcreate exe "!gh pr create --fill-first" .. (<bang>0 ? " --draft" : "")
 command! -bang Prready exe "!gh pr ready" .. (<bang>0 ? " --undo" : "")
 command! Prebody call GhPrEdit()
-command! Pretitle !gh pr edit --title
+command! Pretitle !gh pr edit --title <args>
 command! Prfdiff exe "Scratch" | call setline(1, systemlist("gh pr diff --color=never")) | setlocal filetype=git
 command! Printegration !gh pr checks | column -t -s $'\t'
 command! Prstatus !gh pr view --json mergeStateStatus,mergeable
