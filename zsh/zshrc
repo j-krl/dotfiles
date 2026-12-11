@@ -127,7 +127,7 @@ alias gc="gcloud"
 alias ga="gcloud auth login --update-adc"
 alias batj="bat -l json"
 alias baty="bat -l yaml"
-alias batz='bat $(fzf)'
+alias batz='bat $(fzf --preview "bat --style=numbers --color=always --theme ansi {1}" --preview-window="top,50%")'
 # Get prettified ripgrep output in bat pager
 alias rgb='sh -c "rg --heading --line-number --color=always \"\$@\" | bat" _'
 alias jq="jq --indent 4"
