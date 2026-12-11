@@ -1,6 +1,8 @@
 [core]
 	excludesfile = ~/.config/git/ignore
 	pager = diff-highlight | less
+[fetch]
+	prune = true
 [merge]
 	tool = nvimdiff2
 [mergetool]

@@ -145,15 +145,15 @@ gaps.outer.right =      0
     ctrl-alt-cmd-right = 'focus-monitor --wrap-around right'
     ctrl-alt-cmd-leftSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around left'
     ctrl-alt-cmd-rightSquareBracket = 'move-node-to-monitor --focus-follows-window --wrap-around right'
-    ctrl-alt-cmd-comma = "move-workspace-to-monitor --wrap-around left"
-    ctrl-alt-cmd-period = "move-workspace-to-monitor --wrap-around right"
+    ctrl-alt-cmd-h = "move-workspace-to-monitor --wrap-around left"
+    ctrl-alt-cmd-l = "move-workspace-to-monitor --wrap-around right"
 
     ctrl-cmd-backslash = 'layout tiles accordion'
     ctrl-cmd-f = 'fullscreen'
-    ctrl-cmd-minus = 'resize smart -100'
-    ctrl-cmd-equal = 'resize smart +100'
-    ctrl-cmd-leftSquareBracket = 'resize smart -500'
-    ctrl-cmd-rightSquareBracket = 'resize smart +500'
+    ctrl-cmd-9 = 'resize smart -100'
+    ctrl-cmd-0 = 'resize smart +100'
+    ctrl-cmd-minus = 'resize smart -500'
+    ctrl-cmd-equal = 'resize smart +500'
     ctrl-cmd-period = 'balance-sizes'
 
 # 'service' binding mode declaration.
