@@ -25,6 +25,7 @@
 	dcheckout = "!f() { git checkout \"$(git symbolic-ref refs/remotes/origin/HEAD | sed 's@^refs/remotes/origin/@@')\"; }; f"
 	dco = "dcheckout"
 	dfe = "!f() { git fetch origin \"$(git symbolic-ref refs/remotes/origin/HEAD | sed 's@^refs/remotes/origin/@@')\":\"$(git symbolic-ref refs/remotes/origin/HEAD | sed 's@^refs/remotes/origin/@@')\"; }; f"
+	diffu = "!git add -AN && git diff"
 	dlatest = "!git stash && git dco && git pull"
 	dn = "diff --name-only"
 	fp-amend = "!git add -A && git commit --amend --no-edit && git push --force"
